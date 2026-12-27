@@ -1,0 +1,97 @@
+:root {
+  --ink: #1b2733;
+  --muted: #5a6876;
+  --line: #d3dae1;
+  --page: #f3f5f7;
+  --surface: #ffffff;
+  --accent: #0b5a8a;
+  --accent-soft: #dcebf4;
+  --bad: #9c2f16;
+  --bad-soft: #fbeae5;
+  --warn: #7a5200;
+  --warn-soft: #fdf3dc;
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--page);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1240px; margin: 0 auto; padding: 24px 20px 64px; }
+h1 { font-size: 1.5rem; margin: 0 0 4px; }
+h2 { font-size: 1.12rem; margin: 24px 0 8px; }
+h3 { font-size: 1rem; margin: 20px 0 6px; }
+p { margin: 8px 0; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.lead { max-width: 75ch; }
+
+.bar { background: var(--accent); padding: 12px 20px; }
+.bar a { color: #fff; font-weight: 600; text-decoration: none; }
+
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px; }
+.columns > * { min-width: 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 4px 20px 20px; }
+.panel label { display: block; margin: 12px 0; }
+.panel input { display: block; width: 100%; margin-top: 4px; }
+.files { list-style: none; padding: 0; margin: 0; }
+.files li { padding: 6px 0; border-top: 1px solid var(--line); }
+.files .muted { display: block; font-size: 0.9rem; }
+
+input, select, button, .button {
+  font: inherit; color: inherit; background: var(--surface);
+  border: 1px solid #9aa7b3; border-radius: 4px; padding: 7px 10px;
+}
+button, .button { cursor: pointer; text-decoration: none; display: inline-block; }
+button:hover:not(:disabled), .button:hover { border-color: var(--accent); }
+button:disabled { cursor: progress; opacity: 0.65; }
+:focus-visible { outline: 3px solid #f0a30a; outline-offset: 1px; }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.link { border: 0; background: none; padding: 0; color: var(--accent); text-decoration: underline; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 16px; margin: 16px 0; }
+.controls label { display: grid; gap: 4px; font-size: 0.9rem; }
+.controls input[type="number"] { width: 9.5rem; }
+.search { display: flex; align-items: center; gap: 8px; }
+
+.notice { border-left: 4px solid; padding: 8px 14px; margin: 12px 0; }
+.notice ul { margin: 4px 0; padding-left: 18px; }
+.bad { color: var(--bad); background: var(--bad-soft); }
+.warn { color: var(--warn); background: var(--warn-soft); }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); margin: 20px 0 16px; }
+.tabs button { border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; padding: 8px 12px; }
+.tabs [aria-current] { border-color: var(--accent); font-weight: 600; }
+
+.scroll { overflow-x: auto; }
+.tall { max-height: 70vh; overflow: auto; }
+.tall thead th { position: sticky; top: 0; z-index: 1; }
+table { border-collapse: collapse; width: 100%; background: var(--surface); }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+thead th { background: #e8edf1; font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.grid { table-layout: fixed; min-width: 760px; }
+.grid th:first-child { width: 64px; }
+.grid td { padding: 4px; }
+.cell {
+  width: 100%; height: 100%; min-height: 92px; text-align: left; padding: 6px 8px;
+  display: flex; flex-direction: column; border-color: var(--line);
+}
+.cell[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.cell.short { border-color: var(--bad); }
+.cell-head { display: flex; justify-content: space-between; width: 100%; font-size: 0.85rem; }
+.load { height: 4px; background: var(--accent); margin: 4px 0 6px; }
+.short .load { background: var(--bad); }
+.codes { font: 0.8rem/1.45 Consolas, "Cascadia Mono", monospace; overflow-wrap: anywhere; }
+.boxed { background: var(--surface); border: 1px solid var(--line); padding: 10px 12px; }
+.roster { columns: 200px; padding-left: 28px; }
+.prose { max-width: 760px; }
+.bars td:nth-child(2) { width: 100%; }
+.bar-fill { display: block; height: 14px; margin-top: 4px; background: var(--accent); }
+
+@media print {
+  .bar, .controls, .tabs, .link { display: none; }
+  main { padding: 0; }
+}
