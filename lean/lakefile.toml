@@ -1,0 +1,6 @@
+name = "ExamTT"
+version = "1.0.0"
+defaultTargets = ["ExamTT"]
+
+[[lean_lib]]
+name = "ExamTT"
