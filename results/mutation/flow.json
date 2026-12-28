@@ -1,0 +1,18 @@
+{
+  "module": "examtt/core/flow.py",
+  "total": 104,
+  "killed": 93,
+  "alive": [
+    "dòng 154: Gt -> GtE",
+    "dòng 60: 1 -> 2",
+    "dòng 60: 62 -> 63",
+    "dòng 142: 2 -> 3",
+    "dòng 151: 1 -> 2",
+    "dòng 157: Lt -> LtE",
+    "dòng 111: 1 -> 2",
+    "dòng 112: 2 -> 3",
+    "dòng 113: 2 -> 3",
+    "dòng 114: 2 -> 3",
+    "dòng 157: 0 -> 1"
+  ]
+}

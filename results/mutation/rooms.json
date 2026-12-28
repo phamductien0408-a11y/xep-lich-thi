@@ -1,0 +1,11 @@
+{
+  "module": "examtt/core/rooms.py",
+  "total": 41,
+  "killed": 37,
+  "alive": [
+    "dòng 89: True -> False",
+    "dòng 107: Sub -> Add",
+    "dòng 73: 2 -> 3",
+    "dòng 104: LtE -> Lt"
+  ]
+}

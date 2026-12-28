@@ -1,0 +1,21 @@
+{
+  "module": "examtt/core/matching.py",
+  "total": 61,
+  "killed": 47,
+  "alive": [
+    "dòng 91: False -> True",
+    "dòng 37: 1 -> 2",
+    "dòng 40: LtE -> Lt",
+    "dòng 75: Add -> Sub",
+    "dòng 86: True -> False",
+    "dòng 87: Lt -> LtE",
+    "dòng 31: 1 -> 2",
+    "dòng 34: 0 -> 1",
+    "dòng 40: 0 -> 1",
+    "dòng 72: 1 -> 2",
+    "dòng 34: 1 -> 2",
+    "dòng 46: Lt -> LtE",
+    "dòng 85: 1 -> 2",
+    "dòng 46: 0 -> 1"
+  ]
+}
