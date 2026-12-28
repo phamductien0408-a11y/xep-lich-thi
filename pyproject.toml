@@ -65,3 +65,6 @@ src = ["src", "tests", "experiments", "tools"]
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
 ignore = ["SIM108", "B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["examtt"]
