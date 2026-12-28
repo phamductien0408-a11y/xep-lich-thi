@@ -25,14 +25,14 @@ một phút để Numba biên dịch. Tài liệu API nằm ở `/docs`.
 
 ## Dữ liệu nhập
 
-| Tệp | Bắt buộc | Nội dung |
-|---|---|---|
-| `dang_ky.csv` | có | sinh viên đăng ký môn |
-| `phong.csv` | có | phòng, sức chứa, loại `thuong`, `may` hoặc `rieng` |
-| `ca_thi.csv` | có | ca thi theo thứ tự thời gian |
-| `mon_thi.csv` | | thời lượng, loại phòng, giảng viên, ca cố định |
-| `can_bo.csv` | | cán bộ coi thi, ca bận, số buổi tối đa |
-| `nhu_cau.csv` | | phòng riêng, thêm giờ, mỗi ngày một môn |
+| Tệp           | Bắt buộc | Nội dung                                           |
+| ------------- | -------- | -------------------------------------------------- |
+| `dang_ky.csv` | có       | sinh viên đăng ký môn                              |
+| `phong.csv`   | có       | phòng, sức chứa, loại `thuong`, `may` hoặc `rieng` |
+| `ca_thi.csv`  | có       | ca thi theo thứ tự thời gian                       |
+| `mon_thi.csv` |          | thời lượng, loại phòng, giảng viên, ca cố định     |
+| `can_bo.csv`  |          | cán bộ coi thi, ca bận, số buổi tối đa             |
+| `nhu_cau.csv` |          | phòng riêng, thêm giờ, mỗi ngày một môn            |
 
 Hai bộ ví dụ nằm trong `data/samples`. Nguồn và giấy phép dữ liệu: [data/README.md](data/README.md).
 
@@ -48,7 +48,6 @@ web                    giao diện React, TypeScript
 lean                   chứng minh hoán đổi Kempe bằng Lean 4
 tests                  kiểm thử đơn vị, thuộc tính, đối chứng, API
 experiments, results   thực nghiệm và số liệu gốc
-report                 báo cáo: chương Markdown và tập lệnh dựng Word
 ```
 
 ## Kiểm thử
@@ -85,11 +84,3 @@ lake env lean Check.lean
 
 Mất khoảng ba giờ trên máy 8 nhân. Phép đo đã có trong `results/` được bỏ qua. Hạt giống ngẫu nhiên
 đều cố định. Các bước giới hạn theo thời gian (sinh cột, CP-SAT) có thể cho cận khác nhau giữa các máy.
-
-Bản báo cáo hoàn chỉnh là `report/bao-cao.docx` và `report/bao-cao.pdf`. Dựng lại từ các chương Markdown
-vào `report/build` (bước PDF cần Microsoft Word):
-
-```
-.venv\Scripts\python -m report.build
-powershell -ExecutionPolicy Bypass -File report\to_pdf.ps1
-```
